@@ -88,7 +88,7 @@
     <div class="about-text">
       <h3>Hi!</h3>
       <p>I am finishing an MSc in Advanced Artificial Intelligence at Comillas ICAI in Madrid, where I work on deep reinforcement learning, world models and reasoning models, with a second thread in machine learning for structural biology.</p>
-      <p>In the summer of 2026 I was a G-RIPS research fellow at Zuse Institute Berlin (Freie Universität Berlin) together with IPAM (UCLA), where I worked on sparse view X ray 3D reconstruction of biological structures. Our method, X-SplineHer, beat NeRF and Gaussian Splatting based baselines, and the work became an oral paper at Off Grid 2026, with an extended version under review at 3DV 2027.</p>
+      <p>In the summer of 2026 I was a G-RIPS research fellow at Zuse Institute Berlin (Freie Universität Berlin) together with IPAM (UCLA), where I worked on sparse view X ray 3D reconstruction of biological structures. Our method, X-SplineHer, beat NeRF and Gaussian Splatting based baselines, and the work is under review at 3DV 2027.</p>
       <p>Earlier I spent a semester as an exchange student in computer science at the Colorado School of Mines, and a summer as a Data and AI intern at Accenture. I like taking methods from papers to working code, and I keep most of what I build on GitHub. In my free time, I develop <a href="#games">puzzle games</a>.</p>
     </div>
   </div>
@@ -98,13 +98,29 @@
     <div class="proj-imgbox"><img src="img/seashell.gif" alt="Rotating sea shell reconstruction"></div>
     <div class="proj-text">
       <h4>Return of the Splines</h4>
-      <p>Oral at Off Grid 2026; extended version under review at 3DV 2027. Sparse view X ray 3D reconstruction of biological structures with hierarchical spline fields. <a href="Volume_2026-08-12_01-44-16.html">Results</a></p>
+      <p>Under review at 3DV 2027. Sparse view X ray 3D reconstruction of biological structures with hierarchical spline fields. <a href="Volume_2026-08-12_01-44-16.html">Results</a></p>
     </div>
   </div>
 </div>
 
 <div class="wide">
   <h2>Some Projects</h2>
+
+  <div class="proj-row">
+    <div class="proj-imgbox"><img src="img/headland.gif" alt="Top down view of a tractor performing a headland turn between vineyard rows"></div>
+    <div class="proj-text">
+      <h4>HeadlandRL: Learning Adaptive Headland Turns for an Autonomous Vineyard Vehicle</h4>
+      <p>RL for vineyard headland turns on the CSIC Renault Twizy. A Gymnasium simulator with full-footprint collisions and gear-switch latency forces a three-point turn. PPO with gSDE learns it through an adaptive backplay curriculum seeded by a Hybrid A* expert. Ongoing: geometric vs dynamics domain randomization against a privileged oracle, imitation learning (DAgger) to distill it into an RMA-style student that adapts online from history, a JEPA latent objective and sim-to-real deployment via ROS and ONNX.</p><div class="project-links"><a class="project-link" href="https://github.com/pepert03/HeadlandRL"><svg class="icon"><use href="#github-icon"></use></svg>Code</a></div>
+    </div>
+  </div>
+
+  <div class="proj-row">
+    <div class="proj-imgbox"><img src="img/protein_binder.gif" alt="Rotating 3D view of a designed binder bound to the EGFR surface"></div>
+    <div class="proj-text">
+      <h4>De Novo Protein Binders for EGFR and TNF alpha</h4>
+      <p>My entry to the Anthropic x Adaptyv protein design competition. I designed binder candidates for two targets, EGFR and TNF alpha, and screened them in silico with Boltz-2 and AlphaFold2 Multimer. The repo has the code, the predicted complexes and an interactive 3D viewer. Everything is computational and not experimentally validated.</p><div class="project-links"><a class="project-link" href="https://github.com/pepert03/protein-binder-design"><svg class="icon"><use href="#github-icon"></use></svg>Code</a><a class="project-link" href="https://pepert03.github.io/protein-binder-design/"><svg class="icon"><use href="#web-icon"></use></svg>Website</a></div>
+    </div>
+  </div>
 
   <div class="proj-row">
     <div class="proj-imgbox"><img src="img/microfold.gif" alt="Rotating predicted peptide backbone compared with the ground truth structure"></div>
@@ -133,16 +149,8 @@
   <div class="proj-row">
     <div class="proj-imgbox"><img src="img/rainbow.gif" alt="Hopper environment controlled by the Rainbow DQN agent"></div>
     <div class="proj-text">
-      <h4>Deep Reinforcement Learning: Rainbow DQN for Visual Environments</h4>
-      <p>Rainbow DQN built from scratch in PyTorch for pixel based MuJoCo control (Hopper, Walker2d, Humanoid): all six Rainbow components, mixed precision, uint8 replay buffer, about 4x vanilla DQN on Hopper (3692 vs 918).</p><div class="project-links"><a class="project-link" href="https://github.com/pepert03/DQN-Rainbow-Pixel-Control"><svg class="icon"><use href="#github-icon"></use></svg>Code</a><a class="project-link" href="https://github.com/pepert03/DQN-Rainbow-Pixel-Control/blob/main/Report/main.pdf"><svg class="icon"><use href="#pdf-icon"></use></svg>Report</a></div>
-    </div>
-  </div>
-
-  <div class="proj-row">
-    <div class="proj-imgbox"><img src="img/ppo_curves_square.png" alt="Training curves arranged in a two by two grid: mean reward, actor loss, critic loss and entropy"></div>
-    <div class="proj-text">
-      <h4>PPO vs SAC for Pixel Based Locomotion</h4>
-      <p>PPO and discrete SAC pipelines for Hopper v5 from pixel observations, with replay buffer training, logging, checkpointing and evaluation videos.</p><div class="project-links"><a class="project-link" href="https://github.com/Javirios03/P3_PPO_SAC"><svg class="icon"><use href="#github-icon"></use></svg>Code</a><a class="project-link" href="https://github.com/Javirios03/P3_PPO_SAC/blob/master/Report/main.pdf"><svg class="icon"><use href="#pdf-icon"></use></svg>Report</a></div>
+      <h4>Deep Reinforcement Learning from Pixels: Rainbow DQN, PPO and SAC</h4>
+      <p>Value based and policy based agents built from scratch in PyTorch for pixel based MuJoCo control. Rainbow DQN on Hopper, Walker2d and Humanoid implements all six Rainbow components with mixed precision and a uint8 replay buffer, reaching about 4x vanilla DQN on Hopper (3692 vs 918). The companion study trains PPO and discrete SAC on Hopper v5 from the same pixel observations, with replay buffer training, logging, checkpointing and evaluation videos, to compare the three families on identical environments.</p><div class="project-links"><a class="project-link" href="https://github.com/pepert03/DQN-Rainbow-Pixel-Control"><svg class="icon"><use href="#github-icon"></use></svg>Rainbow code</a><a class="project-link" href="https://github.com/pepert03/DQN-Rainbow-Pixel-Control/blob/main/Report/main.pdf"><svg class="icon"><use href="#pdf-icon"></use></svg>Rainbow report</a><a class="project-link" href="https://github.com/Javirios03/P3_PPO_SAC"><svg class="icon"><use href="#github-icon"></use></svg>PPO/SAC code</a><a class="project-link" href="https://github.com/Javirios03/P3_PPO_SAC/blob/master/Report/main.pdf"><svg class="icon"><use href="#pdf-icon"></use></svg>PPO/SAC report</a></div>
     </div>
   </div>
 
