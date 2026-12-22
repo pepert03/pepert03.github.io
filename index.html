@@ -57,6 +57,7 @@
   .proj-imgbox img { display: block; width: 100%; height: 100%; object-fit: cover; }
   .proj-text { flex: 1 1 auto; }
   .proj-text h4 { font-size: 1.15em; margin: 0 0 8px 0; }
+  .about-text p, .proj-text p, .proj-solo p { text-align: justify; hyphens: auto; }
   .proj-solo { margin-top: 40px; }
   .proj-solo h4 { font-size: 1.15em; margin: 0 0 8px 0; }
   ul.pubs { padding-left: 1.4em; margin: 0.5em 0; }
@@ -70,6 +71,8 @@
     .proj-row, .about-row { flex-direction: column; }
     .proj-imgbox { flex-basis: auto; width: min(100%, 280px); }
     .about-photo { flex-basis: auto; width: min(100%, 360px); }
+    .proj-imgbox, .about-photo { align-self: center; }
+    .proj-text h4, .proj-solo h4 { text-align: center; }
   }
 </style>
 </head>
